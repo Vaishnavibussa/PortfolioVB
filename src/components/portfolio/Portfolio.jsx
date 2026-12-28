@@ -41,7 +41,7 @@ const items=[
         tech:"Python, TensorFlow, Keras, numpy, pandas, OpenCV, Convolutional Neural Networks",
         desc:"Developed a real-time system to detect driver fatigue using facial landmark tracking and eye aspect ratio analysis. Triggered audio-visual alerts upon detecting drowsiness, achieving 90%+ accuracy on webcam input.",
         github: "https://github.com/Vaishnavibussa/DriverDrowsinessDetection",
-        live: "hhttps://driverdrowsinessdetection-nxg1.onrender.com/"
+        live: "https://driverdrowsinessdetection-nxg1.onrender.com/"
     },
     {
         id:5,
@@ -115,10 +115,10 @@ const Portfolio = () => {
     <div className="portfolio" id="Portfolio" ref={ref}>
       {/* <br /><br /><br /><br /><br /><br /><br /> */}
         <div className="progress">
-            <h1>Portfolio</h1>
+            <h1>Selected work</h1>
             
             <motion.div style={{scaleX}} className="progressBar"></motion.div>
-            <p>Dive into my portfolio, where tech stacks meet real-world impact!</p>
+            <p>Selected projects across enterprise workflows, applied AI, and full-stack product development.</p>
         </div>
         <br /><br />
 

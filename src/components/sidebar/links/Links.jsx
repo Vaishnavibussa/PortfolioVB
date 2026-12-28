@@ -44,7 +44,7 @@ const styles = {
   },
 };
 
-const Links = ({ open }) => {
+const Links = ({ open, onNavigate }) => {
   const items = ["Homepage", "About", "Experience", "Portfolio", "Achievements", "Contact"];
 
   return (
@@ -58,7 +58,7 @@ const Links = ({ open }) => {
         <motion.a
           key={item}
           href={`#${item}`}
-          onClick={() => document.querySelector(".sidebar button")?.click()}
+          onClick={onNavigate}
           style={styles.link}
           variants={itemVariants}
           whileHover={{ scale: 1.1 }}

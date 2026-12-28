@@ -18,7 +18,7 @@
     padding: 0 24px;
 
     .textContainer {
-      width: 58%;
+      width: 54%;
       height: 100%;
       display: flex;
       justify-content: center;
@@ -45,30 +45,10 @@
           box-shadow: 0 0 16px #68d391;
         }
 
-        @media (min-width: 739px) and (max-width: 1024px) {
-          .myself {
-            .wrapper {
-              max-width: 900px;
-
-              .textContainer {
-                width: 56%;
-
-                h1 { font-size: clamp(3.4rem, 7vw, 5rem); }
-                .intro { max-width: 520px; }
-              }
-            }
-
-            .imageContainer {
-              right: 2%;
-              width: 40vw;
-              max-width: 420px;
-            }
-          }
-        }
       }
 
       .eyebrow { color: #f0a230; font-size: 1.1rem; font-weight: 700; }
-      h1 { font-size: clamp(4rem, 7vw, 6.8rem); line-height: 0.92; letter-spacing: -0.055em; color: #f7f7fa; }
+      h1 { font-size: clamp(3.25rem, 5.3vw, 5rem); line-height: 0.96; letter-spacing: -0.055em; color: #f7f7fa; }
       .role { font-size: clamp(1.35rem, 2vw, 2rem); color: #aaaab8; font-weight: 500; margin-top: 6px;
         span { color: #f0a230; }
       }
@@ -104,13 +84,32 @@
         span { color: #f0a230; margin-left: 6px; }
       }
     }
+
+    @media (min-width: 739px) and (max-width: 1200px) {
+      .myself {
+        .wrapper {
+          max-width: 1120px;
+
+          .textContainer {
+            width: 54%;
+            h1 { font-size: clamp(2.4rem, 5.3vw, 4rem); }
+            .intro { max-width: 520px; }
+          }
+        }
+
+        .imageContainer {
+          right: 3%;
+          width: min(34vw, 360px);
+        }
+      }
+    }
   }
 
   .imageContainer {
     position: absolute;
     right: 5%;
     bottom: 0;
-    width: min(42vw, 520px);
+    width: min(38vw, 520px);
     height: 88%;
 
     &::before {
@@ -155,7 +154,7 @@
         left: 20px;
         width: calc(100% - 40px);
 
-        h1 { font-size: 3.25rem; }
+        h1 { font-size: clamp(2.25rem, 9vw, 3rem); white-space: nowrap; }
         .role { font-size: 1.15rem; }
         .intro { font-size: 0.95rem; line-height: 1.55; max-width: 92%; }
         .availability { font-size: 0.66rem; }

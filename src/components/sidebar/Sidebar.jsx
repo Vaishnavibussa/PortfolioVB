@@ -38,7 +38,7 @@ const Sidebar = () => {
 >
     {/* // <motion.div className="sidebar" animate={open?"open":"closed"}> */}
       <motion.div className="bg" variants={variants}>
-        <Links open={open}/>
+        <Links open={open} onNavigate={() => setOpen(false)} />
       </motion.div>
       <ToggleButton setOpen={setOpen} open={open}/>
 

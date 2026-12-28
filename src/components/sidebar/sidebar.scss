@@ -9,6 +9,14 @@
   width: 400px; // default for desktop
   z-index: 1000;
 
+  &:not(.open) {
+    pointer-events: none;
+
+    button {
+      pointer-events: auto;
+    }
+  }
+
   @include mobile {
     width: 50vw !important; // half width on mobile
   }

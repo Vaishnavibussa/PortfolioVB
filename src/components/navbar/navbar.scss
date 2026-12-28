@@ -5,7 +5,8 @@
   background: rgba(11,11,18,0.88);
   backdrop-filter: blur(18px);
   border-bottom: 1px solid rgba(255,255,255,0.06);
-  position: relative;
+  position: sticky;
+  top: 0;
   z-index: 20;
 
   .wrapper {
@@ -18,11 +19,14 @@
     height: 100%;
 
     .brand {
-      font-size: 1.25rem;
-      font-weight: 850;
-      letter-spacing: -0.04em;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
       margin-left: 68px;
-      span { color: #f0a230; }
+      line-height: 1;
+
+      span { color: #f4f4f7; font-size: 0.83rem; font-weight: 800; letter-spacing: 0.13em; }
+      small { color: #92929f; font-size: 0.58rem; font-weight: 600; letter-spacing: 0.17em; }
     }
   }
 
@@ -57,7 +61,10 @@
 
   @include mobile {
     .wrapper { padding: 0 16px; }
-    .brand { margin-left: 52px; }
+    .brand { margin-left: 52px;
+      span { font-size: 0.72rem; }
+      small { font-size: 0.52rem; }
+    }
     .social { gap: 6px;
       a img { width: 20px; height: 20px; }
       a:nth-last-of-type(1), a:nth-last-of-type(2) { display: none; }

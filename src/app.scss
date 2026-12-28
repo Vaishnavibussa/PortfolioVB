@@ -24,12 +24,8 @@ a {
     color: inherit;
 }
 
-section{
-    scroll-snap-align: center;
-}
-
 section[id] {
-    scroll-margin-top: 70px;
+    scroll-margin-top: 82px;
 }
 
 .about-section {
@@ -90,8 +86,7 @@ section[id] {
 }
 
 .footer-section{
-    height: 20px;
-
+    padding: 0 24px;
 }
 
 

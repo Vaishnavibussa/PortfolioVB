@@ -1,6 +1,5 @@
 import "./app.scss"
 import Contact from "./components/contact/Contact";
-import Cursor from "./components/cursor/Cursor";
 import Footer from "./components/footer/Footer";
 import Myself from "./components/myself/Myself";
 import Navbar from "./components/navbar/Navbar";
@@ -10,10 +9,8 @@ import Achievements from "./components/achievements/Achievements";
 
 const App = () => {
   return <div className="site-shell">
-    <Cursor />
-     {/* <h1>Hello</h1> */}
+    <Navbar />
     <section id="Homepage">
-      <Navbar />
       <Myself />
     </section>
     <section id="About" className="about-section">
@@ -33,7 +30,6 @@ const App = () => {
       </div>
     </section>
     <section id="Experience"><Services /></section>
-    {/* <section id="Potfolio" ><Parallax type="portfolio"/></section> */}
     <Portfolio />
     <section id="Achievements"><Achievements /></section>
     <section id="Contact">
@@ -43,8 +39,6 @@ const App = () => {
         <section className="footer-section">
       <Footer />
     </section>
-    
-    {/* <section><Test/></section> */}
   </div>;
 };
 

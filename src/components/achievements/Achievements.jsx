@@ -75,7 +75,7 @@ const Achievements = () => {
   };
 
   return (
-    <section className="achievements-section" id="Achievements">
+    <section className="achievements-section">
       <h1 className="title">My Achievements</h1>
 
       <div className="cards-container">

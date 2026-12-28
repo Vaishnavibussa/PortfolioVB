@@ -129,8 +129,8 @@ import "./services.scss";
 
 const variants = {
   initial: {
-    x: -500,
-    y: 100,
+    x: 0,
+    y: 24,
     opacity: 0,
   },
   animate: {
@@ -138,7 +138,7 @@ const variants = {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 1,
+      duration: 0.65,
       staggerChildren: 0.15,
     },
   },
@@ -150,7 +150,6 @@ const internships = [
     role: "Trainee Software Engineer",
     period: "July 2026 - Present",
     location: "Hyderabad, Telangana",
-    logo: "/rsa.jpg",
     description: [
       "Develop enterprise data-ingestion platforms, backend services, REST API integrations, and data-governance workflows.",
       "Delivered the first phase of an application-identity migration, including database schema evolution, metadata synchronization, and backward-compatible integrations.",
@@ -163,7 +162,6 @@ const internships = [
     role: "Software Engineer Intern",
     period: "Jan 2026 - June 2026",
     location: "Hyderabad, Telangana",
-    logo: "/rsa.jpg",
     description: [
       "Built MCP-based orchestration for an enterprise conversational AI platform, integrating document retrieval, database tools, and REST APIs for intelligent query routing.",
       "Developed a secure, customizable configuration wizard for assistant deployment and data-source integration.",
@@ -175,7 +173,6 @@ const internships = [
     role: "Software Developer Intern",
     period: "Feb 2025 - Sep 2025",
     location: "Remote, Hyderabad",
-    logo: "rsa.jpg",
     certificate: "https://drive.google.com/file/d/10uSzv54-hNXrV0NJQpclqHse85SGG-vi/view?usp=sharing",
     description: [
       "Developed a real-time, AI-powered roadside assistance application using React.js, Node.js, Express, REST APIs, and PostgreSQL.",
@@ -191,7 +188,8 @@ const Services = () => {
       className="services"
       variants={variants}
       initial="initial"
-      animate="animate"
+      whileInView="animate"
+      viewport={{ once: true, amount: 0.1 }}
     >
       <motion.div className="section internships" variants={variants}>
         <div className="sectionHeading">
