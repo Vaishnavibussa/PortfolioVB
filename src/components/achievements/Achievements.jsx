@@ -33,8 +33,8 @@ const achievementsData = [
   {
     title: "DSA Book",
     icon: "03",
-    short: "Author of DSA Essentials guide.",
-    full: "Authored a comprehensive Data Structures and Algorithms book for college students, covering linked lists, trees, sorting, and problem-solving techniques with examples and exercises.",
+    short: "Co-author of a beginner-friendly data structures guide.",
+    full: "Co-authored Data Structures Essentials with the Advanced Academic Center as an accessible introduction to core data structures and algorithms.",
   },
   {
     title: "Leadership & Mentorship",
@@ -53,17 +53,6 @@ const achievementsData = [
     icon: "05",
     short: "Contributor at GSSoC & dev communities.",
     full: "Actively contribute to open-source projects with a focus on educational tools and developer communities. Recognized contributor at GSSoC and other initiatives.",
-  },
-  {
-  title: "Beyond Tech",
-  icon: "06",
-  short: "Achievements in dance and sports at national level.",
-  full: (
-    <ul>
-      <li><strong>National Classical Dancer</strong> – Performed in prestigious cultural festivals and events across India.</li>
-      <li><strong>National Softball Player</strong> – Represented state in inter-state and national-level championships.</li>
-    </ul>
-  ),
 },
 ];
 
@@ -80,16 +69,26 @@ const Achievements = () => {
 
       <div className="cards-container">
         {achievementsData.map((item, index) => (
-          <div key={index} className="card">
+          <div key={item.title} className="card">
             <div className="card-header">
               <span className="icon" aria-hidden="true">{item.icon}</span>
               <h2>{item.title}</h2>
             </div>
             <p className="short-desc">{item.short}</p>
 
-            {expandedIndex === index && <div className="full-desc">{item.full}</div>}
+            {expandedIndex === index && (
+              <div className="full-desc" id={`achievement-details-${index}`}>
+                {item.full}
+              </div>
+            )}
 
-            <button onClick={() => toggle(index)} className="toggle-btn">
+            <button
+              type="button"
+              onClick={() => toggle(index)}
+              className="toggle-btn"
+              aria-expanded={expandedIndex === index}
+              aria-controls={`achievement-details-${index}`}
+            >
               {expandedIndex === index ? "Show Less ▲" : "More Info ▼"}
             </button>
           </div>

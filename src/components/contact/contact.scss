@@ -56,9 +56,19 @@
     }
   }
 
-  .scrollToTop { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 18px; cursor: pointer; color: #9898a5;
+  .scrollToTop {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 18px auto 0;
+    padding: 8px 12px;
+    color: #9898a5;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
     .arrowIcon { font-size: 0.9rem; }
-    h6 { margin: 0; font-weight: 600; }
+    span { font-size: 0.8rem; font-weight: 600; }
   }
 
   @include mobile {

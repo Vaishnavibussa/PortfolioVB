@@ -72,8 +72,8 @@ const Contact = () => {
           <div>
             <input type="text" required placeholder="Name" name="name" /><br /><br />
             <input type="email" required placeholder="Email" name="email" /><br /><br />
-            <textarea rows={8} placeholder="Message" name="message" /><br /><br />
-            <button>Submit</button>
+            <textarea rows={6} required placeholder="Message" name="message" /><br /><br />
+            <button type="submit">Send message</button>
 
             {/* Success/Error Message */}
             {error && <p style={{ color: "red" }}>Something went wrong. Try again.</p>}
@@ -82,7 +82,8 @@ const Contact = () => {
         </motion.form>
 
         {/* ⬆️ Scroll to Top Button */}
-        <motion.div
+        <motion.button
+          type="button"
           className="scrollToTop"
           initial={{ y: 100, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
@@ -99,9 +100,9 @@ const Contact = () => {
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
         >
           <FaArrowUp className="arrowIcon" />
-          <h6>(back to homepage)</h6>
+          <span>Back to top</span>
            <br />
-        </motion.div>
+        </motion.button>
       </div>
     </motion.div>
   );
