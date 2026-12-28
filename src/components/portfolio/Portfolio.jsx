@@ -93,7 +93,6 @@ const ProjectVisual = ({ item }) => (
       <strong>{item.visual.metric}</strong>
       <span>{item.visual.caption}</span>
     </div>
-    <span className="visualOrb" aria-hidden="true" />
   </div>
 );
 

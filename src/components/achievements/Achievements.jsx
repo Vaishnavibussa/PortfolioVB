@@ -76,11 +76,13 @@ const Achievements = () => {
             </div>
             <p className="short-desc">{item.short}</p>
 
-            {expandedIndex === index && (
-              <div className="full-desc" id={`achievement-details-${index}`}>
-                {item.full}
-              </div>
-            )}
+            <div
+              className="full-desc"
+              id={`achievement-details-${index}`}
+              hidden={expandedIndex !== index}
+            >
+              {item.full}
+            </div>
 
             <button
               type="button"

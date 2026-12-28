@@ -24,7 +24,7 @@ const App = () => {
         </p>
         <div className="about-metrics">
           <div><strong>9.24</strong><span>CGPA</span></div>
-          <div><strong>50%</strong><span>Efficiency improved</span></div>
+          <div><strong>50%</strong><span>Response efficiency improved</span></div>
           <div><strong>3×</strong><span>Hackathon winner</span></div>
         </div>
       </div>
