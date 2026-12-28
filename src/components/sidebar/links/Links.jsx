@@ -57,7 +57,8 @@ const Links = ({ open }) => {
       {items.map((item) => (
         <motion.a
           key={item}
-href={`#${item}`}
+          href={`#${item}`}
+          onClick={() => document.querySelector(".sidebar button")?.click()}
           style={styles.link}
           variants={itemVariants}
           whileHover={{ scale: 1.1 }}

@@ -42,7 +42,10 @@
     a:hover img { opacity: 1; transform: translateY(-2px); }
   }
 
-  #resume {
+  .resume-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 34px;
     color: #f0a230;
     border: 1px solid #4b3a24;
     background: transparent;
@@ -59,6 +62,6 @@
       a img { width: 20px; height: 20px; }
       a:nth-last-of-type(1), a:nth-last-of-type(2) { display: none; }
     }
-    #resume { font-size: 0.62rem; padding: 7px 9px; }
+    .resume-link { font-size: 0.62rem; padding: 7px 9px; min-height: 30px; }
   }
 }

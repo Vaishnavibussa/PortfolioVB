@@ -192,7 +192,6 @@ const Services = () => {
       variants={variants}
       initial="initial"
       animate="animate"
-      id="Experience"
     >
       <motion.div className="section internships" variants={variants}>
         <div className="sectionHeading">

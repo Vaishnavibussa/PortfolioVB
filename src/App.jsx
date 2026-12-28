@@ -16,10 +16,26 @@ const App = () => {
       <Navbar />
       <Myself />
     </section>
-    <section id="Services"><Services /></section>
+    <section id="About" className="about-section">
+      <div className="about-content">
+        <p className="section-kicker">About</p>
+        <h2>Engineering dependable systems with measurable impact.</h2>
+        <p>
+          I am a software engineer working across enterprise backend systems,
+          data integration, REST APIs, and AI-driven products. My approach combines
+          strong engineering fundamentals, thoughtful system design, and an accountable focus on production outcomes.
+        </p>
+        <div className="about-metrics">
+          <div><strong>9.24</strong><span>CGPA</span></div>
+          <div><strong>50%</strong><span>Efficiency improved</span></div>
+          <div><strong>3×</strong><span>Hackathon winner</span></div>
+        </div>
+      </div>
+    </section>
+    <section id="Experience"><Services /></section>
     {/* <section id="Potfolio" ><Parallax type="portfolio"/></section> */}
     <Portfolio />
-    <section id="Ach"><Achievements /></section>
+    <section id="Achievements"><Achievements /></section>
     <section id="Contact">
 
     <Contact />  

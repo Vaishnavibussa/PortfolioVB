@@ -28,6 +28,67 @@ section{
     scroll-snap-align: center;
 }
 
+section[id] {
+    scroll-margin-top: 70px;
+}
+
+.about-section {
+    background: #0d0d15;
+    border-bottom: 1px solid #242430;
+    padding: 90px 24px;
+
+    .about-content {
+        max-width: 1120px;
+        margin: auto;
+
+        .section-kicker {
+            color: #f0a230;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            font-size: 0.75rem;
+            font-weight: 800;
+        }
+
+        h2 {
+            max-width: 760px;
+            margin-top: 10px;
+            color: #f4f4f7;
+            font-size: clamp(2.2rem, 4vw, 4rem);
+            line-height: 1.05;
+            letter-spacing: -0.04em;
+        }
+
+        > p:not(.section-kicker) {
+            max-width: 760px;
+            margin-top: 18px;
+            color: #aaaab6;
+            line-height: 1.75;
+        }
+    }
+
+    .about-metrics {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 150px));
+        gap: 12px;
+        margin-top: 32px;
+
+        div {
+            border-top: 1px solid #33333f;
+            padding-top: 12px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        strong { color: #f0a230; font-size: 1.5rem; }
+        span { color: #9696a3; font-size: 0.78rem; margin-top: 4px; }
+    }
+
+    @media (max-width: 738px) {
+        padding: 70px 16px;
+        .about-metrics { grid-template-columns: repeat(3, 1fr); }
+    }
+}
+
 .footer-section{
     height: 20px;
 

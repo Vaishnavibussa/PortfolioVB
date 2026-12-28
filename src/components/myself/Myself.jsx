@@ -33,11 +33,11 @@ const Myself = () => {
           <span />
           Trainee Software Engineer at HSBC
         </motion.div>
-        <motion.p className="eyebrow" variants={textVariants}>Hello, I&apos;m</motion.p>
+        <motion.p className="eyebrow" variants={textVariants}>Software Engineer</motion.p>
         <motion.h1 variants={textVariants}>Vaishnavi Bussa</motion.h1>
-        <motion.h2 className="role" variants={textVariants}>Software Engineer <span>&amp;</span> AI/ML Builder</motion.h2>
+        <motion.h2 className="role" variants={textVariants}>Enterprise Systems <span>&amp;</span> AI Engineering</motion.h2>
         <motion.p className="intro" variants={textVariants}>
-          I build dependable full-stack systems, enterprise integrations, and AI-powered products with a focus on real-world impact.
+          I design and deliver scalable backend systems, resilient integrations, and AI-powered products focused on measurable business impact.
         </motion.p>
         <motion.div  variants={textVariants}  className="buttons">
           <motion.a className="latestworks" href="#Portfolio" variants={textVariants}>View my work</motion.a>
@@ -45,7 +45,7 @@ const Myself = () => {
         </motion.div>
         <motion.a
           id="resume"
-          href="https://drive.google.com/file/d/1NiBhIR46s4tow8N_ixJnd1vhCikCDjgV/view?usp=sharing"
+          href="https://drive.google.com/file/d/1W2TS6argcMQxdWfJRtyZrjGmn5Ybpej5/view?usp=drive_link"
           target="_blank"
           rel="noopener noreferrer"
           variants={textVariants}

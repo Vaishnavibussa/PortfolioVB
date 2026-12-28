@@ -1,6 +1,5 @@
 import Sidebar from "../sidebar/Sidebar"
 import "./navbar.scss"
-import {motion} from "framer-motion"
 const Navbar = () => {
   return (
     <div className="navbar">
@@ -12,22 +11,14 @@ const Navbar = () => {
             <a href="https://www.linkedin.com/in/vaishnavi-bussa-621a02292/"><img src="/linkedin.png" alt="" /></a>
             <a href="https://github.com/Vaishnavibussa"><img src="/github.png" alt="" /></a>
             <a href="https://leetcode.com/u/Vaishnavibussa/"><img src="/leetcode.png" alt="" /></a>
-            <a href="https://www.instagram.com/bvaishnavi_66/"><img src="/instagram.png" alt="" /></a>
-            
-            <a href="https://discord.com/channels/@me"><img src="/discord.png" alt="" /></a>
-            <motion.button
-  id="resume"
-  animate={{
-    scale: [1, 1.1, 1],
-  }}
-  transition={{
-    duration: 1.5,
-    repeat: Infinity,
-    ease: "easeInOut",
-  }}
->
-  <a href="https://drive.google.com/file/d/1NiBhIR46s4tow8N_ixJnd1vhCikCDjgV/view?usp=sharing" target="_blank" rel="noopener noreferrer">RESUME</a>
-</motion.button>
+            <a
+              className="resume-link"
+              href="https://drive.google.com/file/d/1W2TS6argcMQxdWfJRtyZrjGmn5Ybpej5/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Resume
+            </a>
 
             {/* <button id="resume"><a href="">RESUME</a></button> */}
         </div>
