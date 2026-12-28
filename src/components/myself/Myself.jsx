@@ -23,8 +23,12 @@ const Myself = () => {
       initial="initial" animate="animate">
         <motion.div className="availability" variants={textVariants}>
           <span />
-          Trainee Software Engineer at HSBC
+          Software Engineer. Innovator. Technical Mentor.
+          <br /> 
         </motion.div>
+        <motion.p className="tagline" variants={textVariants}>
+          Building reliable data systems and intelligent software.
+        </motion.p>
         <motion.p className="eyebrow" variants={textVariants}>Software Engineer</motion.p>
         <motion.h1 variants={textVariants}>Vaishnavi Bussa</motion.h1>
         <motion.h2 className="role" variants={textVariants}>Enterprise Platforms <span>&amp;</span> Applied AI</motion.h2>

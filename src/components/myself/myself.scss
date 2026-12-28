@@ -47,6 +47,14 @@
 
       }
 
+      .tagline {
+        max-width: 520px;
+        margin-top: -8px;
+        color: #c7c7d1;
+        font-size: 0.92rem;
+        line-height: 1.5;
+      }
+
       .eyebrow { color: #f0a230; font-size: 1.1rem; font-weight: 700; }
       h1 { font-size: clamp(3.25rem, 5.3vw, 5rem); line-height: 0.96; letter-spacing: -0.055em; color: #f7f7fa; }
       .role { font-size: clamp(1.35rem, 2vw, 2rem); color: #aaaab8; font-weight: 500; margin-top: 6px;
@@ -139,6 +147,7 @@
 
         h1 { font-size: clamp(2.25rem, 9vw, 3rem); white-space: nowrap; }
         .role { font-size: 1.15rem; }
+        .tagline { font-size: 0.86rem; }
         .intro { font-size: 0.95rem; line-height: 1.55; max-width: 92%; }
         .availability { font-size: 0.66rem; }
       }
