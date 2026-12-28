@@ -1,62 +1,62 @@
 
 
-import React, { useState } from "react";
+import { useState } from "react";
 import "./achievements.scss";
 
 const achievementsData = [
 {
   title: "Hackathons & Competitions",
-  icon: "./Hackwin.jpg",
-  short: "Built Crop Cartel — a farm-to-fork platform using AI and blockchain.",
+  icon: "01",
+  short: "3× hackathon winner and Agentic Engineering recognition.",
   full: (
     <ul>
-      <li>Participated in several hackathons, including <strong>Crop Cartel</strong>, a digital platform
-      connecting farmers directly with consumers, leveraging <em>AI/ML</em> for crop predictions and
-      <em> blockchain</em> for secure transactions.</li>
+      <li>Winner — HSBC Hackathon 2025, Vivitsu 2024, and VNR National-Level Hackathon among 539 teams.</li>
+      <li>Recognised in the Design &amp; User Experience category at Agentic Engineering Hackathon 2026.</li>
     </ul>
   ),
 },
   {
     title: "Certificates",
-    icon: "https://th.bing.com/th/id/OIP.rlmMYri37rq9NM2XD5bvLAHaKI?rs=1&pid=ImgDetMain",
-    short: "Certified in Fullstack, Cloud, ML & DSA.",
+    icon: "02",
+    short: "Cisco, AWS, Google, NPTEL and Spoken Tutorial certifications.",
     full: (
       <ul>
-        <li>Contributor at GirlScript Summer of Code (GSSoC'24)</li>
-        <li>Completed courses on AI/ML, Data Structures, and Web Development</li>
-        <li>Certified in Fullstack Development & Cloud Technologies</li>
+        <li>JCAP: Programming Essentials in JavaScript — Cisco.</li>
+        <li>AIML Virtual Intern — Google.</li>
+        <li>Database Management Systems and Java — Spoken Tutorial.</li>
+        <li>Data Science for Engineers — NPTEL.</li>
+        <li>Machine Learning Foundations — AWS Academy.</li>
+        <li>CCNA: Introduction to Networks (TCP/IP) — Cisco.</li>
       </ul>
     ),
   },
   {
     title: "DSA Book",
-    icon: "https://th.bing.com/th/id/OIP.VTDtBY9ssUVZXyGIsEl6ugHaEI?w=286&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3",
+    icon: "03",
     short: "Author of DSA Essentials guide.",
     full: "Authored a comprehensive Data Structures and Algorithms book for college students, covering linked lists, trees, sorting, and problem-solving techniques with examples and exercises.",
   },
   {
     title: "Leadership & Mentorship",
-    icon: "heroine.jpeg",
-    short: "Led 250+ members as G-Jeevan President & mentored 40+ juniors.",
+    icon: "04",
+    short: "Presidential leadership and technical mentorship at scale.",
     full: (
-      <p>
-        Beyond the IDE, I wear many hats —<br />
-        As the <strong>President of G-Jeevan Club</strong>, I’ve led impactful initiatives, curated tech-driven events,
-        and overseen operations for a vibrant student community of over <strong>250 members</strong>, driving both innovation and engagement.<br />
-        As a <strong>Senior Mentor at AAC</strong>, I’ve guided <strong>40+ juniors</strong> across domains — from <em>web development</em>,
-        <em>AI/ML</em>, to <em>CS fundamentals</em>, nurturing their growth through mentorship and collaboration.
-      </p>
+      <ul>
+        <li>President, G-Jeevan Club — led a 50-member team across initiatives advocating animal rights and welfare.</li>
+        <li>Senior Mentor &amp; Manager, AAC — mentored 40+ developers, led 6 technical teams, improved project delivery by 90%, and managed 10 teammates across operations for 250+ students.</li>
+        <li>Tech Lead Intern, Summer of AI — led AI/ML projects, mentored 20+ peers, and built Python, LLM, optimisation, and ML pipeline solutions.</li>
+      </ul>
     ),
   },
   {
     title: "Open Source & Contributions",
-    icon: "./gssoc.png",
+    icon: "05",
     short: "Contributor at GSSoC & dev communities.",
     full: "Actively contribute to open-source projects with a focus on educational tools and developer communities. Recognized contributor at GSSoC and other initiatives.",
   },
   {
   title: "Beyond Tech",
-  icon: "./dance.jpg", // Choose or create an appropriate icon
+  icon: "06",
   short: "Achievements in dance and sports at national level.",
   full: (
     <ul>
@@ -82,7 +82,7 @@ const Achievements = () => {
         {achievementsData.map((item, index) => (
           <div key={index} className="card">
             <div className="card-header">
-              <img src={item.icon} alt={`${item.title} icon`} className="icon" />
+              <span className="icon" aria-hidden="true">{item.icon}</span>
               <h2>{item.title}</h2>
             </div>
             <p className="short-desc">{item.short}</p>

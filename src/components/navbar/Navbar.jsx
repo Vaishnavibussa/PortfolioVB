@@ -3,17 +3,11 @@ import "./navbar.scss"
 import {motion} from "framer-motion"
 const Navbar = () => {
   return (
-    <>
-  <Sidebar />
     <div className="navbar">
       
       <div className="wrapper">
         <Sidebar />
-        {/* <motion.span 
-        initial={{opacity:0,scale:0.5}}
-        animate={{opacity:1, scale:1}}
-        transition={{duration:0.8}}
-        >Vaishnavi Bussa</motion.span> */}
+        <a className="brand" href="#Homepage">VB<span>.</span></a>
         <div className="social">
             <a href="https://www.linkedin.com/in/vaishnavi-bussa-621a02292/"><img src="/linkedin.png" alt="" /></a>
             <a href="https://github.com/Vaishnavibussa"><img src="/github.png" alt="" /></a>
@@ -39,7 +33,6 @@ const Navbar = () => {
         </div>
       </div>
     </div>
-        </>
   )
 }
 

@@ -1,6 +1,5 @@
 import "./myself.scss"
-import { motion, px } from "framer-motion"
-import {Link} from "react-router-dom";
+import { motion } from "framer-motion"
 const textVariants={
   initial:{
     x:-500,
@@ -24,60 +23,39 @@ const textVariants={
   }
 }
 
-const slideVariants={
-  initial:{
-    x:0,
-  },
-  animate:{
-    x:"-220%",
-    transition:{
-      repeat:Infinity,
-      repeatType:"mirror",
-      duration:20,
-    }
-  },
-}
 const Myself = () => {
   return (
     <div className="myself">
-              {/* <div className="imageContainer">
-            <img src="/normalpic.jpg" height="90px"  alt="" />
-        </div> */}
       <div className="wrapper">
       <motion.div className="textContainer" variants={textVariants}
       initial="initial" animate="animate">
-        <motion.h2  className="vaish" variants={textVariants} >VAISHNAVI BUSSA</motion.h2>
-        <motion.h1  variants={textVariants} >Full Stack | AI/ML | <br /> FinTech | Software </motion.h1>
-        <motion.div  variants={textVariants}  className="buttons">
-          <motion.button className="latestworks" variants={textVariants}> See My Works..</motion.button>
-          <motion.button className="ctcme"  variants={textVariants} >Contact Me</motion.button>
+        <motion.div className="availability" variants={textVariants}>
+          <span />
+          Trainee Software Engineer at HSBC
         </motion.div>
-        <motion.button
-  id="resume"
-  animate={{
-    scale: [1, 1.1, 1],
-  }}
-  transition={{
-    duration: 1.5,
-    repeat: Infinity,
-    ease: "easeInOut",
-  }}
->
-  <a href="" target="_blank" rel="noopener noreferrer">RESUME</a>
-</motion.button>
-
-        <motion.img  variants={textVariants} animate="scrollButton" src="/scroll.png" alt="" />
+        <motion.p className="eyebrow" variants={textVariants}>Hello, I&apos;m</motion.p>
+        <motion.h1 variants={textVariants}>Vaishnavi Bussa</motion.h1>
+        <motion.h2 className="role" variants={textVariants}>Software Engineer <span>&amp;</span> AI/ML Builder</motion.h2>
+        <motion.p className="intro" variants={textVariants}>
+          I build dependable full-stack systems, enterprise integrations, and AI-powered products with a focus on real-world impact.
+        </motion.p>
+        <motion.div  variants={textVariants}  className="buttons">
+          <motion.a className="latestworks" href="#Portfolio" variants={textVariants}>View my work</motion.a>
+          <motion.a className="ctcme" href="#Contact" variants={textVariants}>Let&apos;s connect</motion.a>
+        </motion.div>
+        <motion.a
+          id="resume"
+          href="https://drive.google.com/file/d/1NiBhIR46s4tow8N_ixJnd1vhCikCDjgV/view?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+          variants={textVariants}
+        >
+          Download resume <span aria-hidden="true">↗</span>
+        </motion.a>
       </motion.div>
-
-      <motion.div className="slidingContainer" variants={slideVariants} initial="initial" animate="animate">
-        Innovate. Automate. Elevate. 
-      </motion.div>
-
       </div>
         <div className="imageContainer">
-            {/* <img src="/normalpic4.jpg" height="90px"  alt="" /> */}
-            {/* <img src="/pic4.png"  alt="" /> */}
-            <img src="/img2.jpg"  alt="" />
+            <img src="/vaishnavi-portrait.png" alt="Vaishnavi Bussa, Software Engineer" />
         </div>
       
     </div>

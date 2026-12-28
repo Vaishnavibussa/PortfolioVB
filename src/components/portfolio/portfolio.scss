@@ -1,155 +1,80 @@
-
-
 @import "../../app.scss";
-.portfolio {
-  position: relative;
-  height: auto; // Allow content to define height
 
-  @include mobile {
-    height: auto;
+.portfolio {
+  background: #09090f;
+  padding: 100px 24px 60px;
+
+  .progress {
+    max-width: 1120px;
+    margin: 0 auto 28px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid #282832;
+
+    h1 { color: #f4f4f7; font-size: clamp(2.6rem, 5vw, 4.5rem); letter-spacing: -0.04em; }
+    p { color: #9999a6; margin-top: 10px; }
+    .progressBar { display: none; }
   }
 
   .single-item {
-    margin-bottom: 100px; // Give ample space between projects
-    @include mobile {
-      margin-bottom: 60px;
-    }
+    min-height: 520px;
+    display: flex;
+    align-items: center;
   }
 
-  p {
-    color: rgb(190, 182, 182);
-    font-style: italic;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  section { width: 100%; }
+  .container { max-width: 1120px; margin: auto; }
+  .wrapper {
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 44px;
+    align-items: center;
   }
 
- .progress {
-//   position: sticky;
-  text-align: center;
-  color: orange;
-  font-size: 1.5rem;
-  padding-top: 60px;
-  margin-bottom: 40px;
+  .imageContainer {
+    height: 390px;
+    border: 1px solid #292936;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #15151e;
+    img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s ease; }
+  }
+  .single-item:hover .imageContainer img { transform: scale(1.025); }
 
-  h1 {
-    font-size: 3rem;
-    margin-bottom: 10px;
+  .textContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
 
-    @include mobile {
-      font-size: 2rem;
-      margin-top: 20px;
-      margin-bottom: 10px;
-      text-align: center; // ✅ Ensures centering
+    h2 { color: #f4f4f7; font-size: clamp(2rem, 3vw, 3.2rem); line-height: 1.05; letter-spacing: -0.035em; }
+    h6 { color: #f0a230; font-size: 0.78rem; line-height: 1.5; text-transform: uppercase; letter-spacing: 0.08em; }
+    p { color: #aaaab6; line-height: 1.75; }
+
+    button {
+      background: transparent;
+      color: #ededf2;
+      border: 1px solid #3a3a47;
+      border-radius: 999px;
+      width: auto;
+      min-width: 120px;
+      padding: 11px 16px;
+      cursor: pointer;
+      transition: 0.2s ease;
     }
+    a:first-of-type button { background: #f0a230; border-color: #f0a230; color: #17110a; font-weight: 800; }
+    button:hover { transform: translateY(-2px); }
   }
 
   @include mobile {
-    position: relative; // ✅ Overrides sticky for mobile
-    padding-top: 20px;  // ✅ More vertical space
-    font-size: 1.4rem;
-  }
-
-  .progressBar {
-    height: 10px;
-    background: white;
-    margin: 10px auto 20px auto;
-    width: 80%;
-  }
-}
-
-
-  .container {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    height: 100%;
-    overflow: hidden;
-
-    @include mobile{
-        height: auto;
-    }
-
-    .wrapper {
-      max-width: 1366px;
-      height: 100%;
-      margin: auto;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 50px;
-
-      @include mobile {
-        flex-direction: column;
-        height: auto;
-        padding: 0 20px;
-      }
-
-      .imageContainer {
-        flex: 1;
-        height: 50%;
-
-        @include mobile {
-          width: 100%;
-          max-height: 300px;
-        }
-
-        img {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-
-          @include mobile {
-            object-fit: contain;
-          }
-        }
-      }
-
-      .textContainer {
-        flex: 1;
-        display: flex;
-        flex-direction: column;
-        gap: 30px;
-
-        @include mobile {
-            position: relative;
-          transform: none !important;
-          padding: 10px;
-          align-items: center;
-        }
-
-        h2 {
-          font-size: 2.5rem;
-          text-align: center;
-        }
-
-        h6 {
-          font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-          font-size: 1.1rem;
-          color: rgb(194, 137, 62);
-          text-align: center;
-        }
-
-        p {
-          color: gray;
-          font-size: 1.2rem;
-          line-height: 1.6;
-
-          @include mobile {
-            font-size: 1rem;
-            text-align: center;
-          }
-        }
-
-        button {
-          background: orange;
-          border: none;
-          border-radius: 10px;
-          width: 150px;
-          cursor: pointer;
-          padding: 10px;
-          margin: 5px;
-        }
-      }
+    padding: 72px 16px 30px;
+    .progress { margin-bottom: 10px; h1 { font-size: 2.5rem; } }
+    .single-item { min-height: 0; padding: 34px 0; }
+    .wrapper { grid-template-columns: 1fr; gap: 24px; }
+    .imageContainer { height: 220px; }
+    .textContainer {
+      gap: 12px;
+      h2 { font-size: 1.75rem; }
+      p { font-size: 0.92rem; }
     }
   }
 }

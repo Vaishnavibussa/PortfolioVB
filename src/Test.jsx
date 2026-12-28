@@ -1,9 +1,5 @@
 import {motion} from "framer-motion"
-import { useState, useTransition } from "react"
-
 const Test = () => {
-
-  const [open,setOpen]=useState(false)
   
   const variants={
     visible:(i)=>({opacity:1, x:100, 

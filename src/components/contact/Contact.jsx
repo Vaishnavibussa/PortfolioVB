@@ -33,23 +33,20 @@ const Contact = () => {
         publicKey: '18T4mzdgiy7liVES7',
       })
       .then(
-        (result) => {
+        () => {
           setSuccess(true);
         },
-        (error) => {
+        () => {
           setError(true);
         }
       );
   };
 
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
-
   return (
     <motion.div className="contact" variants={variants} initial="initial" whileInView="animate">
-      <div className="textContainer" variants={variants}>
-        <motion.h1>Let's work together!</motion.h1>
+      <div className="textContainer">
+        <motion.p className="contactLabel">Get in touch</motion.p>
+        <motion.h1>Let&apos;s build something meaningful.</motion.h1>
         <motion.div className="item" variants={variants}>
           <h2>Mail</h2>
           <span>bussavaishnavi366@gmail.com</span>

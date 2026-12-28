@@ -29,11 +29,6 @@ const Parallax = ({ type }) => {
       }}
     >
  <motion.div className="aboutMeContainer" style={{ y: yContent }}>
-   <img
-    src="/normalpic.jpg" // Replace with your actual image path or URL
-    alt="Vaishnavi Bussa"
-    className="profilePic"
-  />
   {/* <h1>Code, Cause & Curiosity ✨</h1>
   <p>
     I’m <span className="highlight">Vaishnavi Bussa</span> — a purpose-driven <strong>Full-Stack Developer</strong>, <strong>AIML Innovator</strong>, and tech storyteller who believes in building solutions that speak to both logic and life. As a B.Tech student in Information Technology at GRIET (<strong>CGPA: 9.32</strong>), I fuse technical rigor with real-world purpose. Whether it’s architecting scalable frontends, backends or training ML models, I strive to create technology that matters.
@@ -49,11 +44,11 @@ As the <strong>President of G-Jeevan Club</strong>, I’ve led impactful initiat
     
     <h1>Code, Cause & Curiosity ✨</h1>
 <p>
-  I’m <span className="highlight">Vaishnavi Bussa</span> - an aspiring Software Engineer, a purpose-driven <strong>Full-Stack Developer</strong>, <strong>AIML Innovator</strong>, and tech storyteller. As a B.Tech IT student at GRIET (<strong>CGPA: 9.32</strong>), I combine technical rigor with real-world impact, building scalable frontends, backends, and ML models that matter.
+  I&apos;m <span className="highlight">Vaishnavi Bussa</span> - an aspiring Software Engineer, a purpose-driven <strong>Full-Stack Developer</strong>, <strong>AIML Innovator</strong>, and tech storyteller. As a B.Tech IT student at GRIET (<strong>CGPA: 9.32</strong>), I combine technical rigor with real-world impact, building scalable frontends, backends, and ML models that matter.
   <br /><br />
-  I’ve interned at <strong>TradeCafe.io</strong>, creating real-time assistance platforms, and was part of the <strong>Summer of AI</strong> cohort at <strong>IIIT Hyderabad & Swecha</strong>, leading AI projects focused on Indic languages and scalable ML systems. As a <strong>GirlScript Summer of Code</strong> contributor, I collaborate on open-source ML and web solutions.
+  I&apos;ve interned at <strong>TradeCafe.io</strong>, creating real-time assistance platforms, and was part of the <strong>Summer of AI</strong> cohort at <strong>IIIT Hyderabad &amp; Swecha</strong>, leading AI projects focused on Indic languages and scalable ML systems. As a <strong>GirlScript Summer of Code</strong> contributor, I collaborate on open-source ML and web solutions.
   <br /><br />
-  My projects include <em>MindHaven</em> (AI-powered mental wellness), <em>Crop Cartel</em> (blockchain-inspired farm-to-fork supply chain), and <em>MindfulScroll</em> (a tool combating doom-scrolling). I’ve won national hackathons like Vivitsu and VNR Hack, and co-authored <em>"Data Structures Essentials"</em>, a beginner-friendly DSA guide.
+  My projects include <em>MindHaven</em> (AI-powered mental wellness), <em>Crop Cartel</em> (blockchain-inspired farm-to-fork supply chain), and <em>MindfulScroll</em> (a tool combating doom-scrolling). I&apos;ve won national hackathons like Vivitsu and VNR Hack, and co-authored <em>&ldquo;Data Structures Essentials&rdquo;</em>, a beginner-friendly DSA guide.
   <br /><br />
   Beyond code, I lead as <strong>President of G-Jeevan Club</strong>, driving initiatives and events for 250+ members, and mentor 40+ juniors at AAC across web development, AI/ML, and computer science fundamentals.
 </p>

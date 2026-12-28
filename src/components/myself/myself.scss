@@ -1,216 +1,176 @@
-
-
 @import "../../app.scss";
 
 .myself {
-  height: calc(100vh - 100px);
+  min-height: calc(100vh - 70px);
   overflow: hidden;
-  background: linear-gradient(100deg, #0c0c1d, #111132);
+  background:
+    radial-gradient(circle at 82% 38%, rgba(245, 166, 35, 0.12), transparent 22%),
+    radial-gradient(circle at 12% 85%, rgba(126, 91, 255, 0.08), transparent 24%),
+    #0b0b12;
   position: relative;
-  @include mobile{}
+  border-bottom: 1px solid rgba(255,255,255,0.06);
 
   .wrapper {
-    max-width: 1366px;
-    height: 100%;
+    max-width: 1240px;
+    height: calc(100vh - 70px);
+    min-height: 620px;
     margin: auto;
-
+    padding: 0 24px;
 
     .textContainer {
-      margin-left: 40%;
-      width: 80%;
+      width: 58%;
       height: 100%;
       display: flex;
-
       justify-content: center;
       flex-direction: column;
-      gap: 40px;
-        //   background-color:saddlebrown;
+      gap: 16px;
+      position: relative;
+      z-index: 3;
 
-      @include mobile {
-        width: 100%;
-        height: 50%;
-        margin-top: 70%;
-        gap: 20px;
+      .availability {
+        display: flex;
         align-items: center;
-        text-align: center;
-        margin-left: 0; /* Reset margin for small screens */
-      }
+        gap: 10px;
+        color: #c7c7d1;
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.13em;
+        margin-bottom: 10px;
 
-      h2 {
-        font-size: 2.5rem;
-        color: rebeccapurple;
-        letter-spacing: 10px;
+        span {
+          width: 8px;
+          height: 8px;
+          border-radius: 50%;
+          background: #68d391;
+          box-shadow: 0 0 16px #68d391;
+        }
 
-        @include mobile {
-          font-size: 1.8rem;
+        @media (min-width: 739px) and (max-width: 1024px) {
+          .myself {
+            .wrapper {
+              max-width: 900px;
 
-          letter-spacing: 5px;
+              .textContainer {
+                width: 56%;
+
+                h1 { font-size: clamp(3.4rem, 7vw, 5rem); }
+                .intro { max-width: 520px; }
+              }
+            }
+
+            .imageContainer {
+              right: 2%;
+              width: 40vw;
+              max-width: 420px;
+            }
+          }
         }
       }
 
-      h1 {
-        font-size: 5.6rem;
-
-        @include mobile {
-          marginbo: 30%;
-          font-size: 2.1rem;
-          
-        }
+      .eyebrow { color: #f0a230; font-size: 1.1rem; font-weight: 700; }
+      h1 { font-size: clamp(4rem, 7vw, 6.8rem); line-height: 0.92; letter-spacing: -0.055em; color: #f7f7fa; }
+      .role { font-size: clamp(1.35rem, 2vw, 2rem); color: #aaaab8; font-weight: 500; margin-top: 6px;
+        span { color: #f0a230; }
       }
-      .vaish{
-        @include mobile{
-            margin-bottom:30px ;
-        }
-      }
+      .intro { max-width: 620px; color: #aaaab7; font-size: 1.08rem; line-height: 1.75; }
 
       .buttons {
         display: flex;
-        gap: 10px;
+        gap: 12px;
+        margin-top: 10px;
 
-        @include mobile {
-
-          display: flex;
-          
+        .ctcme, .latestworks {
+          min-height: 48px;
+          border-radius: 999px;
+          font-size: 0.92rem;
+          font-weight: 700;
+          padding: 0 22px;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          transition: 0.25s ease;
         }
-
-        .button {
-          padding: 20px;
-          border-bottom: 1px solid white;
-          border-radius: 4px;
-          background-color: transparent;
-          color: white;
-          margin-right: 20px;
-          cursor: pointer;
-          font-weight: 300;
-
-          @include mobile {
-            margin-right: 0;
-            width: 80%;
-            text-align: center;
-            padding: 10px;
-          }
-        }
-
-        .ctcme {
-          height: 30px;
-          // width: 30px;
-          border-radius: 10px;
-          font-size: 1rem;
-          margin-top: 10px;
-          font-weight: bold;
-          background-color: #bfb8c7;
-          padding: 4px;
-
-          @include mobile {
-            width: 80%;
-          }
-        }
-        .latestworks {
-          height: 50px;
-          // width: 30px;
-          border-radius: 10px;
-          font-size: 1rem;
-          font-weight: bold;
-          background-color: #bfb8c7;
-          padding: 4px;
-
-          @include mobile {
-            width: 80%;
-          }
-        }
+        .ctcme { border: 1px solid #4b4b58; background: transparent; color: #efeff4; }
+        .latestworks { background: #f0a230; color: #17110a; }
+        .ctcme:hover, .latestworks:hover { transform: translateY(-3px); }
       }
 
-      img {
-        width: 70px;
-        // background-color: #bfb8c7;
-
-        @include mobile {
-          width: 50px;
-        //   display: none;
-          margin-top: 130px;
-        }
+      #resume {
+        width: fit-content;
+        color: #c9c9d3;
+        font-size: 0.86rem;
+        padding: 10px 0;
+        border-bottom: 1px solid #626270;
+        span { color: #f0a230; margin-left: 6px; }
       }
     }
   }
 
   .imageContainer {
-    height: 100%;
     position: absolute;
-    top: 40px;
-    left: 10px;
+    right: 5%;
+    bottom: 0;
+    width: min(42vw, 520px);
+    height: 88%;
 
-    @include mobile {
-      width: 100%;
-      height: 50%;
-      top: -5%;
-      bottom: 0;
-      left: 0;
-      margin-left: 0;
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 12% 4% 4%;
+      border: 1px solid rgba(240,162,48,0.22);
+      border-radius: 48% 48% 18px 18px;
+      transform: rotate(3deg);
     }
 
     img {
-      width: 100%;
-      right: 40px;
-      margin-top: 13%;
-      margin-left: 30%;
-      zoom: 10%;
-      height: 100%;
-      resize: vertical;
       position: relative;
-    //   transform: scale(2.1);
-      transform: scale(1.0);
-      bottom: 2290px;
-      border-radius: 40%;
-      margin-right: 300px;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      filter: saturate(0.88) contrast(1.03);
+      border-radius: 48% 48% 18px 18px;
+      border: 1px solid rgba(255,255,255,0.09);
+    }
+  }
 
-      @include mobile {
-        margin-left: 29%;
+  @include mobile {
+    min-height: 760px;
 
-        width: 50%;
-        height: 50%;
-        bottom: 7%;
-        margin-right: 0;
-        transform: scale(1.3);
-        border-radius: 20%;
-        // margin-top: 40px;
+    .wrapper {
+      height: 760px;
+      min-height: 760px;
+      padding: 0 20px;
+
+      .textContainer {
+        width: 100%;
+        height: 58%;
+        justify-content: flex-end;
+        align-items: flex-start;
+        padding-bottom: 12px;
+        gap: 12px;
+        position: absolute;
+        bottom: 0;
+        left: 20px;
+        width: calc(100% - 40px);
+
+        h1 { font-size: 3.25rem; }
+        .role { font-size: 1.15rem; }
+        .intro { font-size: 0.95rem; line-height: 1.55; max-width: 92%; }
+        .availability { font-size: 0.66rem; }
       }
     }
-  }
 
-  .slidingContainer {
-    position: absolute;
-    font-size: 50vh;
-    bottom: -120px;
-    white-space: nowrap;
-    color: #ffffff09;
-    width: 50%;
-    font-weight: bold;
+    .imageContainer {
+      right: 50%;
+      top: 20px;
+      bottom: auto;
+      width: min(58vw, 280px);
+      height: 38%;
+      transform: translateX(50%);
 
-    @include mobile {
-      font-size: 10vh;
-      bottom: 90px;
-      width: 100%;
-    }
-  }
-
-    #resume {
-    color: rgb(255, 166, 0);
-    margin-left: 5%;
-    background-color: transparent;
-    // border: none;
-    padding: 5px;
-    border-radius: 10%;
-    font-size: 1.6rem;
-    font-weight: bolder;
-    display: none;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-
-    @include mobile {
-      font-size: medium;
-
-      padding: 3px;
+      img { object-position: center 12%; border-radius: 32% 32% 14px 14px; }
     }
   }
 }
-
-

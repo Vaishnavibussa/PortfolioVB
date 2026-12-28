@@ -18,12 +18,12 @@ const items=[
     },
     {
         id:2,
-        title:"MindHaven – Mental Health Management Platform",
-        img:"https://scholarlykitchen.sspnet.org/wp-content/uploads/2023/09/iStock-1479494606.jpg",
-        tech:" Python, Firebase, Gemini API, NodeJS, React.js",
-        desc:"Developed an AI-powered platform with features like chatbot support, journaling, community support and personalized Spotify recommendations. Utilized real-time data analytics for personalized insights and gamification elements to boost user engagement. Enabled direct communication with mental health professionals through the website for comprehensive support",
-        github: "https://github.com/Vaishnavibussa/Mind_Haven",
-        live: "https://youtu.be/gXlkTSWgE6Y?si=sX5QaDm0BY_wqd29"
+        title:"OncoVision AI – Multi-Cancer Detection",
+        img:"https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+        tech:"Python, TensorFlow, Keras, CNN, scikit-learn",
+        desc:"Built a multi-cancer classification system for lung, bone, brain, and eye conditions using 20,000+ MRI scans. Added augmentation, learning-rate scheduling, class-balanced training, and automated evaluation.",
+        github: "https://github.com/Vaishnavibussa",
+        live: "https://github.com/Vaishnavibussa"
     },
     {
         id:3,

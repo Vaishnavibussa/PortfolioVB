@@ -1,178 +1,72 @@
-
-
 @import "../../app.scss";
 
 .contact {
-  height: 100vh;
-  max-width: 1366px;
+  min-height: 680px;
+  max-width: 1120px;
   margin: auto;
-  display: flex;
-  gap: 50px;
-  align-items: flex-start;
-  padding-top: 13%;
-
-  @include mobile {
-    width: 100%;
-    padding-top: 50px;   // reasonable padding on top
-    flex-direction: column;  // stack vertically
-    padding-left: 10px;
-    // padding-right: 10px;
-  }
+  display: grid;
+  grid-template-columns: 1fr 0.82fr;
+  gap: 64px;
+  align-items: center;
+  padding: 100px 24px;
 
   .textContainer {
-    flex: 1;
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: 18px;
 
-    @include mobile {
-      gap: 20px;
-      text-align: center;
-      line-height: 1.4;
-      align-items: center;
-      margin-top: 70px;
-    }
-
-    h1 {
-      color: orange;
-      font-size: 6rem;
-      line-height: 88px;
-
-      @include mobile {
-        font-size: 2.5rem;
-        line-height: 1.2;
-      }
-    }
-
-    span {
-      font-weight: 300;
-      @include mobile {
-        font-size: 1rem;
-      }
+    .contactLabel { color: #f0a230; text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.75rem; font-weight: 800; }
+    h1 { color: #f4f4f7; font-size: clamp(3rem, 5vw, 5.2rem); line-height: 1; letter-spacing: -0.05em; max-width: 620px; }
+    .item { border-top: 1px solid #282832; padding-top: 14px; width: 80%;
+      h2 { color: #777785; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.11em; }
+      span { color: #c7c7d1; display: block; margin-top: 5px; }
     }
   }
 
   .formContainer {
-    flex: 1;
-    position: relative;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    gap: 20px;
+    border: 1px solid #292936;
+    background: #12121b;
+    border-radius: 20px;
+    padding: 28px;
 
-    @include mobile {
-      padding: 20px;
-      // margin-top: 1400px;
-      width: 100%;
-    }
-
-    .phoneSvg {
-      stroke: orange;
-      margin: auto;
-      z-index: -1;
-      width: 100%;
-      @include mobile {
-        max-width: 180px;
-      }
-    }
-
-    form {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-      width: 100%;
-      max-width: 350px;
-
-      input,
-      textarea {
-        padding: 20px;
-        background: transparent;
+    form { width: 100%;
+      input, textarea {
         width: 100%;
-        max-width: 300px;
-        font-size: medium;
-        border: 1px solid white;
-        color: white;
-        border-radius: 5px;
-
-        @include mobile {
-          padding: 12px;
-          font-size: 1rem;
-        }
+        margin-bottom: 12px;
+        padding: 14px 16px;
+        background: #0d0d15;
+        border: 1px solid #30303d;
+        color: #f0f0f4;
+        border-radius: 10px;
+        outline: none;
+        font-size: 0.92rem;
+        resize: vertical;
       }
-
+      input:focus, textarea:focus { border-color: #f0a230; }
       button {
-        padding: 20px;
+        width: 100%;
         border: none;
-        align-items: center;
-        border-radius: 5px;
-        background-color: orange;
+        border-radius: 999px;
+        background: #f0a230;
+        color: #17110a;
+        padding: 13px;
         cursor: pointer;
-        font-weight: 500;
-        margin: 2px auto;
-        font-size: medium;
-
-        @include mobile {
-          padding: 12px;
-          display: block;
-          margin-left: auto;
-          margin-right: auto;
-          font-size: 1rem;
-        }
-      }
-    }
-
-    img {
-      transform: rotate(100deg);
-      cursor: pointer;
-      transition: transform 0.3s ease;
-
-      @include mobile {
-        width: 100px;
+        font-weight: 800;
       }
     }
   }
-}
 
-// Responsive for scrollToTop (optional if used)
-
-.scrollToTop {
-  cursor: pointer;
-
-  .arrowIcon {
-    color: white;
-    font-size: 2.75rem;
-    margin-left: 290px;
-    width: 30px;
-    
-    @media (max-width: 768px) {
-      font-size: 2rem;
-      margin-left: 0;
-    }
-    @include mobile{
-      display: block;
-    margin-left: auto;
-    width: 20px;
-    margin-right: auto;
-    text-align: center;
-      
-    }
+  .scrollToTop { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 18px; cursor: pointer; color: #9898a5;
+    .arrowIcon { font-size: 0.9rem; }
+    h6 { margin: 0; font-weight: 600; }
   }
 
-  h6 {
-    margin: 4px 0 0;
-    color: #eeeeee;
-    margin-left: 250px;
-    font-size: 0.75rem;
-
-    @media (max-width: 768px) {
-      text-align: center;
-
-      margin-left: 0;
-      font-size: 0.45rem;
-    }
-  }
-
-  &:hover .arrowIcon {
-    color: white;
+  @include mobile {
+    min-height: 0;
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 72px 16px;
+    .textContainer h1 { font-size: 2.8rem; }
+    .textContainer .item { width: 100%; }
   }
 }
