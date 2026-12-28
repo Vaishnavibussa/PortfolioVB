@@ -1,73 +1,49 @@
-
-
 import { motion } from "framer-motion";
+
 const variants = {
   open: {
-    transition: {
-      staggerChildren: 0.1,
-    },
+    transition: { staggerChildren: 0.08 },
   },
   closed: {
-    transition: {
-      staggerChildren: 0.05,
-      staggerDirection: -1,
-    },
+    transition: { staggerChildren: 0.04, staggerDirection: -1 },
   },
 };
 
 const itemVariants = {
-  open: {
-    y: 0,
-    opacity: 1,
-  },
-  closed: {
-    y: 50,
-    opacity: 0,
-  },
+  open: { y: 0, opacity: 1 },
+  closed: { y: 12, opacity: 0 },
 };
 
-const styles = {
-  links: {
-    position: "absolute",
-    width: "100%",
-    height: "100%",
-    display: "flex",
-    flexDirection: "column",
-    alignItems: "center",
-    justifyContent: "center",
-    gap: "20px",
-  },
-  link: {
-    fontSize: "1.7rem",
-    color: "black",
-    textDecoration: "none",
-  },
-};
-
-const Links = ({ open, onNavigate }) => {
+const Links = ({ open, onNavigate, navigationRef }) => {
   const items = ["Homepage", "About", "Experience", "Portfolio", "Achievements", "Contact"];
 
   return (
-    <motion.div
-      style={styles.links}
+    <motion.nav
+      id="primary-navigation"
+      ref={navigationRef}
+      className="sidebar-nav"
+      aria-label="Primary navigation"
+      aria-hidden={!open}
       variants={variants}
-      initial={open ? "open" : "closed"}
+      initial="closed"
       animate={open ? "open" : "closed"}
     >
+      <span className="sidebar-label" aria-hidden="true">Navigate</span>
       {items.map((item) => (
         <motion.a
           key={item}
+          className="sidebar-link"
           href={`#${item}`}
           onClick={onNavigate}
-          style={styles.link}
+          tabIndex={open ? 0 : -1}
           variants={itemVariants}
-          whileHover={{ scale: 1.1 }}
-          whileTap={{ scale: 0.95 }}
+          whileHover={{ x: 4 }}
+          whileTap={{ scale: 0.98 }}
         >
           {item}
         </motion.a>
       ))}
-    </motion.div>
+    </motion.nav>
   );
 };
 

@@ -1,49 +1,75 @@
-import { useState } from "react"
-import {motion} from "framer-motion"
-import Links from "./links/Links"
-import "./sidebar.scss"
-import ToggleButton from "./toggleButton/ToggleButton"
+import { useEffect, useRef, useState } from "react";
+import { motion } from "framer-motion";
+import Links from "./links/Links";
+import "./sidebar.scss";
+import ToggleButton from "./toggleButton/ToggleButton";
 
 const Sidebar = () => {
-    const [open,setOpen]=useState(false)
+  const [open, setOpen] = useState(false);
+  const toggleRef = useRef(null);
+  const navigationRef = useRef(null);
 
-    const variants={
-        open:{
-          width:"300px",
-            // clipPath:"circle(1200px at 50px 50px)",
-            transition:{
-                type:"spring",
-                stiffness:100,
-                damping:40,
-            },
+  useEffect(() => {
+    if (!open) return undefined;
 
-        },
-        closed:{
-           width:"0px",
-            // clipPath:"circle(30px at 50px 50px)",
-            transition:{
-                delay:0.2,
-                type:"spring",
-                stiffness:400,
-                damping:40,
-            },
-        },
+    const previousOverflow = document.body.style.overflow;
+    const closeOnEscape = (event) => {
+      if (event.key === "Escape") {
+        setOpen(false);
+        toggleRef.current?.focus();
+      }
     };
-  return (
-    // <motion.div className={`sidebar ${open ? "open" : ""}`} animate={open ? "open" : "closed"}>
-<motion.div
-  className={`sidebar ${open ? "open" : ""}`}
-  initial="closed"
-  animate={open ? "open" : "closed"}
->
-    {/* // <motion.div className="sidebar" animate={open?"open":"closed"}> */}
-      <motion.div className="bg" variants={variants}>
-        <Links open={open} onNavigate={() => setOpen(false)} />
-      </motion.div>
-      <ToggleButton setOpen={setOpen} open={open}/>
 
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", closeOnEscape);
+    navigationRef.current?.querySelector("a")?.focus();
+
+    return () => {
+      window.removeEventListener("keydown", closeOnEscape);
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [open]);
+
+  const closeSidebar = () => {
+    setOpen(false);
+    toggleRef.current?.focus();
+  };
+
+  const variants = {
+    open: {
+      width: "320px",
+      transition: { type: "tween", duration: 0.3, ease: "easeOut" },
+    },
+    closed: {
+      width: "0px",
+      transition: { type: "tween", duration: 0.22, ease: "easeIn" },
+    },
+  };
+
+  return (
+    <motion.div
+      className={`sidebar ${open ? "open" : ""}`}
+      initial="closed"
+      animate={open ? "open" : "closed"}
+    >
+      <button
+        type="button"
+        className="sidebar-backdrop"
+        aria-label="Close navigation menu"
+        aria-hidden={!open}
+        tabIndex={open ? 0 : -1}
+        onClick={closeSidebar}
+      />
+      <motion.div className="bg" variants={variants}>
+        <Links open={open} onNavigate={closeSidebar} navigationRef={navigationRef} />
+      </motion.div>
+      <ToggleButton
+        ref={toggleRef}
+        setOpen={setOpen}
+        open={open}
+      />
     </motion.div>
-  )
-}
+  );
+};
 
 export default Sidebar;

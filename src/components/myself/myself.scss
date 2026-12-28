@@ -117,25 +117,6 @@
     }
   }
 
-  @media (min-width: 739px) and (max-width: 1200px) {
-    .myself {
-      .wrapper {
-        max-width: 1120px;
-
-        .textContainer {
-          width: 54%;
-          h1 { font-size: clamp(2.4rem, 5.3vw, 4rem); }
-          .intro { max-width: 520px; }
-        }
-      }
-
-      .imageContainer {
-        right: 3%;
-        width: min(34vw, 360px);
-      }
-    }
-  }
-
   @include mobile {
     min-height: 760px;
 
@@ -172,6 +153,26 @@
       transform: translateX(50%);
 
       img { object-position: center 12%; border-radius: 32% 32% 14px 14px; }
+    }
+  }
+
+}
+
+@media (min-width: 739px) and (max-width: 1200px) {
+  .myself {
+    .wrapper {
+      max-width: 1120px;
+
+      .textContainer {
+        width: 54%;
+        h1 { font-size: clamp(2.4rem, 5.3vw, 4rem); }
+        .intro { max-width: 520px; }
+      }
+    }
+
+    .imageContainer {
+      right: 3%;
+      width: min(34vw, 360px);
     }
   }
 }

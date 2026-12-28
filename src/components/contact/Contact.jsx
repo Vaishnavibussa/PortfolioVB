@@ -7,7 +7,7 @@ import { FaArrowUp } from "react-icons/fa"; // ⬅️ Make sure to install this 
 
 const variants = {
   initial: {
-    y: 500,
+    y: 24,
     opacity: 0,
   },
   animate: {
